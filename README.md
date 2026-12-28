@@ -1,6 +1,6 @@
 # Hi, I'm Manikanda Babu 👋
 
-🎓 3rd-year Electrical & Electronics Engineering student at Anna University, Tamil Nadu  
+🎓 4th-year Electrical & Electronics Engineering student at Anna University, Tamil Nadu  
 ⚡ Passionate about Power Systems, Power Electronics & Renewable Energy  
 🌐 Building full-stack & IoT projects that solve real problems  
 🛠️ Currently working on an IoT project 
